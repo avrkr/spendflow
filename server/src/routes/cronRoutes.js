@@ -7,9 +7,9 @@ const { sendDailyEmails } = require('../utils/cron');
 // @access  Public (Should be protected with a secret in production)
 router.get('/daily-summary', async (req, res) => {
     // In production, you should check for a secret authorization header
-    // if (req.headers.authorization !== `Bearer ${process.env.CRON_SECRET}`) {
-    //    return res.status(401).json({ message: 'Unauthorized' });
-    // }
+    if (req.headers.authorization !== `Bearer ${process.env.CRON_SECRET}`) {
+        return res.status(401).json({ message: 'Unauthorized' });
+    }
 
     try {
         await sendDailyEmails();
