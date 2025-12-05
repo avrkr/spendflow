@@ -1,0 +1,90 @@
+# ================================
+# OS Files
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# Environment & Secrets
+# ================================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# ================================
+# Logs
+# ================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ================================
+# Dependencies
+# ================================
+node_modules/
+vendor/
+
+# ================================
+# Build Outputs
+# ================================
+dist/
+build/
+out/
+target/
+bin/
+obj/
+
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# ================================
+# Java
+# ================================
+*.class
+*.jar
+*.war
+*.ear
+
+# ================================
+# IDE & Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ================================
+# Cache & Temp
+# ================================
+.cache/
+.tmp/
+.temp/
+
+# ================================
+# Coverage & Reports
+# ================================
+coverage/
+*.lcov
+.nyc_output/
+
+# ================================
+# Lock Files (optional - remove if needed)
+# ================================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
